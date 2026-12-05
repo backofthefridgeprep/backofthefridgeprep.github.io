@@ -51,3 +51,4 @@ Shreya is strong in Python/ML and newer to frontend. Explain frontend changes br
 - Shreya edits in VS Code with the Claude Code extension and pushes to GitHub; GitHub Actions builds and deploys. No zip files.
 - Before pushing: `npm run build` must pass.
 - Domain: backofthefridgeprep.com (DNS points at GitHub Pages; set in repo Settings → Pages).
+- Visitor stats: GoatCounter, no cookies (`goatcounter` in `src/lib/site.ts`, script in `Base.astro`, live build only). Dashboard: https://backofthefridgeprep.goatcounter.com. Sitemap: `@astrojs/sitemap` in `astro.config.mjs` (skips draft/testing pages).

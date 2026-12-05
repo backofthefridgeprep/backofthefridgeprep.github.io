@@ -8,4 +8,7 @@ export const site = {
   tagline: 'Sunday meal prep, tested in my kitchen.',
   email: 'backofthefridge.prep@gmail.com',
   pinterest: 'https://www.pinterest.com/backofthefridgeprep/',
+  // Visitor counts: https://backofthefridgeprep.goatcounter.com (no cookies).
+  // Set to '' to turn counting off.
+  goatcounter: 'backofthefridgeprep',
 };
