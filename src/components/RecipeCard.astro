@@ -2,7 +2,6 @@
 import { Image } from 'astro:assets';
 import type { Recipe } from '../lib/content';
 import { formatMinutes, totalMinutes } from '../lib/content';
-import TestedStamp from './TestedStamp.astro';
 import { getPhoto } from '../lib/photos';
 
 interface Props { recipe: Recipe; index?: number }
@@ -40,7 +39,6 @@ const tint = index % 2 === 0 ? 'var(--saffron-soft)' : 'var(--pop-soft)';
     <p class="eyebrow">{kicker}{!d.babyAge && d.cuisine.length > 0 && ` · ${d.cuisine.join(' · ')}`}</p>
     <h3>{d.title}</h3>
     <div class="meta">
-      {d.tested && <TestedStamp date={d.tested.date} by={d.tested.by} size="sm" />}
       {time && <span class="chip">{time}</span>}
     </div>
   </div>

@@ -1,6 +1,6 @@
 # Back of the Fridge
 
-Sunday meal prep, tested in my kitchen. By Shreya. Live at https://backofthefridgeprep.com
+Weekend meal prep, tested in my kitchen. By Shreya. Live at https://backofthefridgeprep.com
 
 Built with [Astro](https://astro.build), deployed to GitHub Pages by GitHub Actions on every push to `main`.
 
@@ -18,7 +18,7 @@ Everything lives in `src/content/`. The schema is in `src/content.config.ts`; th
 
 **A recipe** — `src/content/recipes/<slug>.md`. Structured data goes in the frontmatter (ingredients, times, storage, diet, tags); the method goes in the Markdown body. Copy an existing file as a starting point.
 
-**A Sunday prep** — `src/content/preps/<slug>.md`. The week's menu, the cooking timeline, and a list of the recipe slugs it uses.
+**A weekend prep** — `src/content/preps/<slug>.md`. The week's menu, the cooking timeline, and a list of the recipe slugs it uses.
 
 YAML gotcha: in the `{ item: ..., note: ... }` style, any value containing a comma must be in quotes, e.g. `note: "stems trimmed, halved if large"`.
 

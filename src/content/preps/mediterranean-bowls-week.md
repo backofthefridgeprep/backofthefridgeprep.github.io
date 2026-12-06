@@ -1,6 +1,6 @@
 ---
 title: Mediterranean Bowls Week
-description: One Sunday, one 425°F oven, eleven rice bowls. Chicken for the first few days, tofu and the rest in the freezer.
+description: One weekend, one 425°F oven, eleven rice bowls. Chicken for the first few days, tofu and the rest in the freezer.
 date: 2026-09-20
 tags: [mediterranean, sheet-pan, freezer-friendly, high-protein]
 containers: 11

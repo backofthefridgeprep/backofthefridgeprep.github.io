@@ -7,7 +7,7 @@
    Examples:
    - "Add a new recipe for mutter paneer. Here are my notes: ..."
    - "Add palak_paneer.jpg as the photo for the palak paneer recipe."
-   - "Make the banner on the Sunday prep page say ... instead."
+   - "Make the banner on the weekend prep page say ... instead."
 4. Check the change in the browser.
 5. Save it to GitHub: Source Control panel (left sidebar) → type a short message → Commit → Sync Changes.
    Or in the terminal:
@@ -22,4 +22,4 @@
 - Recipe: copy a file in `src/content/recipes/`, rename it, edit. It stays hidden until it has `tested:` with the date you cooked it (or keep `draft: true`).
 - Photo: drop it in `src/assets/photos/`, then add `photo: file_name.jpg` and `imageAlt: ...` to the recipe.
 - Tip/article: add a `.md` file in `src/content/articles/`.
-- Sunday prep: copy a file in `src/content/preps/`.
+- Weekend prep: copy a file in `src/content/preps/`.

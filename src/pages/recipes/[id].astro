@@ -1,7 +1,6 @@
 ---
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
-import TestedStamp from '../../components/TestedStamp.astro';
 import StorageTable from '../../components/StorageTable.astro';
 import ShoppingList from '../../components/ShoppingList.astro';
 import { render, getEntry } from 'astro:content';
@@ -75,7 +74,7 @@ const jsonLd: Record<string, unknown> = {
           {d.draft && ' · Draft (not published)'}
           {d.testing && !d.tested && ' · Testing'}
         </p>
-        {d.testing && !d.tested && <p class="testing-note">Testing — I haven't cooked this one yet. It gets my Tested stamp once I have.</p>}
+        {d.testing && !d.tested && <p class="testing-note">Testing — I haven't cooked this one yet. It goes up for good once I have.</p>}
         <h1>{d.title}</h1>
         {
           facts.length > 0 && (
@@ -97,11 +96,6 @@ const jsonLd: Record<string, unknown> = {
       </div>
       <div class="rhead-side">
         {photo && <Image src={photo} alt={d.imageAlt ?? ''} widths={[500, 900]} sizes="(min-width: 900px) 420px, 100vw" class="rphoto" loading="eager" />}
-        {d.tested && (
-          <div class="stamp-wrap">
-            <TestedStamp date={d.tested.date} by={d.tested.by} times={d.tested.times} />
-          </div>
-        )}
       </div>
     </header>
 
@@ -116,7 +110,7 @@ const jsonLd: Record<string, unknown> = {
           </ul>
         </aside>
       )
-    }
+  }
 
     {
       d.ingredients.length > 0 && (
@@ -133,7 +127,7 @@ const jsonLd: Record<string, unknown> = {
           )}
         </section>
       )
-    }
+  }
 
     <section id="steps" class="steps" aria-labelledby="steps-h">
       <div class="sec-head">
@@ -176,7 +170,7 @@ const jsonLd: Record<string, unknown> = {
       )}
       {prep && (
         <p>
-          Part of the Sunday prep <a href={`/preps/${prep.id}/`}>{prep.data.title}</a> ({formatDate(prep.data.date)}).
+          Part of the weekend prep <a href={`/preps/${prep.id}/`}>{prep.data.title}</a> ({formatDate(prep.data.date)}).
         </p>
       )}
       {d.source.kind === 'adapted' && d.source.credit && (
@@ -228,13 +222,9 @@ const jsonLd: Record<string, unknown> = {
   .rhead h1 { font-size: clamp(2.3rem, 5vw, 3.4rem); margin-bottom: 0.6em; }
   .rhead-side { position: relative; }
   .rhead :global(.rphoto) { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--radius); }
-  .has-photo .stamp-wrap { position: absolute; right: -14px; bottom: -22px; background: var(--paper); border-radius: 50%; padding: 6px; }
   .rhead:not(.has-photo) { grid-template-columns: 1fr auto; }
-  .rhead:not(.has-photo) .stamp-wrap { padding-top: 24px; }
   @media (max-width: 640px) {
     .rhead:not(.has-photo) { grid-template-columns: 1fr; }
-    .rhead:not(.has-photo) .stamp-wrap { padding-top: 0; }
-    .has-photo .stamp-wrap { right: 8px; }
   }
 
   .facts { display: flex; flex-wrap: wrap; margin: 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); width: fit-content; max-width: 100%; }

@@ -61,7 +61,7 @@ const stationClass = (s?: string) => (s ? 's-' + s.toLowerCase().replace(/[^a-z]
   <PrepBanner />
   <article class="wrap">
     <header class="phead">
-      <p class="eyebrow">Sunday prep · {formatDate(d.date)}{d.draft && ' · Draft (not published)'}{d.testing && ' · Testing, not cooked yet'}</p>
+      <p class="eyebrow">Weekend prep · {formatDate(d.date)}{d.draft && ' · Draft (not published)'}{d.testing && ' · Testing, not cooked yet'}</p>
       <h1>{d.title}</h1>
       <p class="lede">{d.description}</p>
       <dl class="facts">

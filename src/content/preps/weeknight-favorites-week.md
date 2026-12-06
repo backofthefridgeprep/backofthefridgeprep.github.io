@@ -1,6 +1,6 @@
 ---
 title: Five Weeknight Favorites
-description: "About 2 hours on Sunday preps the parts for four dinners: a chipotle-style bowl, cauliflower tacos, creamy mushroom pasta and coconut chili ramen. The fifth, a 25-minute pasta, is cooked fresh."
+description: "About 2 hours over the weekend preps the parts for four dinners: a chipotle-style bowl, cauliflower tacos, creamy mushroom pasta and coconut chili ramen. The fifth, a 25-minute pasta, is cooked fresh."
 date: 2026-10-04
 tags: [vegetarian, sheet-pan, components, weeknight]
 containers: 20

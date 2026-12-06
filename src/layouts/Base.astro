@@ -18,7 +18,7 @@ const ogImage = image ? new URL(image, Astro.site).toString() : undefined;
 const path = Astro.url.pathname;
 const nav = [
   { href: '/recipes/', label: 'Recipes' },
-  { href: '/preps/', label: 'Sunday preps' },
+  { href: '/preps/', label: 'Weekend preps' },
   { href: '/tips/', label: 'Tips' },
   { href: '/about/', label: 'About' },
 ];
@@ -86,7 +86,7 @@ const nav = [
           <div>
             <p class="eyebrow">Cook</p>
             <a href="/recipes/">Recipes</a>
-            <a href="/preps/">Sunday preps</a>
+            <a href="/preps/">Weekend preps</a>
             <a href="/tips/">Tips</a>
           </div>
           <div>

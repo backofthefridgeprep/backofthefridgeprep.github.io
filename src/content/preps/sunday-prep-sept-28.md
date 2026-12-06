@@ -1,6 +1,6 @@
 ---
 title: Four Dishes, Twenty Meals
-description: Lunch and dinner for two people, Monday to Friday, from about three hours of Sunday cooking. Oven, Instant Pot and stove all run at once.
+description: Lunch and dinner for two people, Monday to Friday, from about three hours of weekend cooking. Oven, Instant Pot and stove all run at once.
 date: 2026-09-27
 tags: [vegetarian, instant-pot, indian, family, 20-meals]
 containers: 20

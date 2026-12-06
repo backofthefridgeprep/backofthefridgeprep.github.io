@@ -2,7 +2,7 @@
 //
 // Two collections:
 //   recipes — one dish (or one technique) per Markdown file. Steps live in the body.
-//   preps   — one Sunday prep session: the week's menu, the cooking timeline,
+//   preps   — one weekend prep session (shop Friday, prep Saturday, cook Sunday): the week's menu, the cooking timeline,
 //             and where each container goes (fridge vs freezer).
 //
 // The house rule is enforced here: a recipe can't be published (draft: false)
@@ -57,7 +57,7 @@ const recipes = defineCollection({
         date: z.coerce.date(),
         draft: z.boolean().default(false),
         // Live on the site so Shreya can cook from it, but labeled "Testing — not cooked yet",
-        // no Tested stamp, and hidden from Google. Swap for a `tested` block once she's cooked it.
+        // no tested line, and hidden from Google. Swap for a `tested` block once she's cooked it.
         testing: z.boolean().default(false),
         kind: z.enum(['recipe', 'technique']).default('recipe'),
 
@@ -114,7 +114,7 @@ const recipes = defineCollection({
           })
           .default({ kind: 'original' }),
 
-        prep: reference('preps').optional(), // the Sunday prep this came from
+        prep: reference('preps').optional(), // the weekend prep this came from
       })
       .refine((r) => r.draft || r.tested || r.testing, {
         message: 'Published recipes need a `tested` block (date you cooked it). Add one, or set draft: true or testing: true.',
@@ -126,7 +126,7 @@ const recipes = defineCollection({
       }),
 });
 
-// One step in a Sunday prep plan. `recipe` links the step to its recipe, which
+// One step in a weekend prep plan. `recipe` links the step to its recipe, which
 // shows as a tappable chip that opens that recipe's ingredients and steps.
 const planStep = z.object({
   task: z.string(),
@@ -139,7 +139,7 @@ const preps = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    date: z.coerce.date(), // the Sunday you cook
+    date: z.coerce.date(), // the weekend you cook (usually the Sunday)
     draft: z.boolean().default(false),
     testing: z.boolean().default(false), // live but labeled "not cooked yet" (see recipes)
     tags: z.array(z.string()).default([]),

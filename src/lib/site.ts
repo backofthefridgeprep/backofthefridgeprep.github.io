@@ -5,7 +5,7 @@ export const site = {
   author: 'Shreya',
   byline: 'by Shreya',
   // Not shown on the page; used for search results and link previews.
-  tagline: 'Sunday meal prep, tested in my kitchen.',
+  tagline: 'Weekend meal prep, tested in my kitchen.',
   email: 'backofthefridge.prep@gmail.com',
   pinterest: 'https://www.pinterest.com/backofthefridgeprep/',
   // Visitor counts: https://backofthefridgeprep.goatcounter.com (no cookies).
